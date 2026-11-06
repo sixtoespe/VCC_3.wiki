@@ -101,4 +101,4 @@ The items below are **ideas, not confirmed release commitments**.
 - [ ] 🔭 Grow the celestial object database
 - [ ] 🌙 Add a dark-mode theme for night-sky viewing
 
-⬅️ Previous: [[Installation-and-Setup]] · ➡️ Next: [[Contributing-and-Project-Info]]
+⬅️ Previous: [[Contributing-and-Project-Info]] · ➡️ Next: [[Installation-and-Setup]]

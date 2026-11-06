@@ -72,4 +72,4 @@ Check that the home page displays, navigation opens the correct sections, images
 
 If the project eventually adds accounts, saved progress, or a server-side database, it will need secure server-side services. **Never commit passwords, private credentials, or API keys.** 🔒
 
-➡️ Next: [[Features-and-Usage]]
+ ⬅️ Back: [[Features-and-Usage]]

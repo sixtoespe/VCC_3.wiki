@@ -53,3 +53,5 @@ Our learners range from curious beginners to aspiring astronauts and seasoned sp
 ## 🌈 Why NovaQuest Interactive?
 
 The universe is the biggest classroom there is. NovaQuest Interactive aims to turn curiosity into discovery, one planet, star, and galaxy at a time. 🚀🌟
+
+➡️ Next: [[Contributing-and-Project-Info]]

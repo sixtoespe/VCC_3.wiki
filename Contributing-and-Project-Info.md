@@ -93,4 +93,4 @@ People distributing the software must retain the required copyright and license 
 
 📄 See the [LICENSE](https://github.com/sixtoespe/novaquest-interactive/blob/main/LICENSE) file in the repository, or read the official text: https://opensource.org/license/mit
 
-⬅️ Previous: [[Features-and-Usage]] · 🏠 Back to [[Home]]
+⬅️ Previous: [[Home]] · 🏠 Back to [[Features-and-Usage]]
