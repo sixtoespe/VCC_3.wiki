@@ -23,9 +23,9 @@ Welcome to the **NovaQuest Interactive GitHub Wiki**! 🚀 Whether you dream of 
 | Page | What's Inside |
 |---|---|
 | 🏠 [[Home]] | Project name, company overview, description, mission, and Wiki contents |
-| 🚀 [[Installation-and-Setup]] | Requirements, installation, launch instructions, GIF demo, and troubleshooting |
-| 🎮 [[Features-and-Usage]] | Features, how to use the platform, an example mission, testing, and roadmap |
 | 🤝 [[Contributing-and-Project-Info]] | Contribution rules, credits, acknowledgments, and license |
+| 🎮 [[Features-and-Usage]] | Features, how to use the platform, an example mission, testing, and roadmap |
+| 🚀 [[Installation-and-Setup]] | Requirements, installation, launch instructions, GIF demo, and troubleshooting |
 
 ## 🌟 Description
 
