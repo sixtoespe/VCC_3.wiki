@@ -52,9 +52,10 @@ If the site relies on modules, API endpoints, or a build tool, use the startup i
 
 Check that the home page displays, navigation opens the correct sections, images load, and the layout works on a smaller screen.
 
-## 🎬 Installation Demonstration GIF (optional)
+## 🎬 Installation Demonstration GIF
 
-![NovaQuest Interactive installation demonstration](YOUR_INSTALLATION_GIF_URL)
+<img width="860" height="470" alt="novaquest-installation-demo" src="https://github.com/user-attachments/assets/71677d12-050f-4d41-ac5b-ef3e490bedc9" />
+
 
 *Placeholder: record cloning the repository, opening it in VS Code, and launching the site. Upload the GIF, then replace `YOUR_INSTALLATION_GIF_URL` with its image URL, or delete this section.*
 
