@@ -54,7 +54,7 @@ Check that the home page displays, navigation opens the correct sections, images
 
 ## 🎬 Installation Demonstration GIF
 
-<img width="860" height="470" alt="novaquest-installation-demo" src="https://github.com/user-attachments/assets/71677d12-050f-4d41-ac5b-ef3e490bedc9" />
+![NovaQuest Interactive installation demonstration](https://raw.githubusercontent.com/sixtoespe/ConfigAssets/novaquest-installation-demo.gif)
 
 
 *Placeholder: record cloning the repository, opening it in VS Code, and launching the site. Upload the GIF, then replace `YOUR_INSTALLATION_GIF_URL` with its image URL, or delete this section.*
