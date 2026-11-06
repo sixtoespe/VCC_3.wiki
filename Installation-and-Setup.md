@@ -21,7 +21,7 @@ Welcome to the **NovaQuest Interactive launch bay**! 🧑‍🚀🛰️ This gui
 Open your terminal and run:
 
 ```bash
-git clone https://github.com/sixtoespe/VCC_3/wiki.git
+git clone https://github.com/sixtoespe/novaquest-interactive.git
 ```
 
 **Replace `sixtoespe` and `novaquest-interactive` with the actual GitHub owner and repository name if they differ.** The URL above is an example, not a verified live repository.
